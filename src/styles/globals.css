@@ -1,0 +1,114 @@
+@import "tailwind-preset-mantine";
+
+@theme {
+  --font-plusJakartaSans: var(--font-plusJakartaSans);
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+
+  --color-primary: #002050;
+
+  --color-secondary-400: #54577a;
+  --color-secondary-500: #141522;
+
+  --color-dark1: #181a20;
+  --color-dark2: #5c5c5c;
+  --color-dark3: #898a8c;
+  --color-dark4: #c2c2c2;
+}
+
+@layer components {
+  .error {
+    @apply border border-red-500;
+  }
+
+  .mantine-TextInput-label,
+  .mantine-YearPickerInput-label,
+  .mantine-Select-label,
+  .mantine-Textarea-label,
+  .mantine-FileInput-label {
+    @apply text-base leading-[22px] font-semibold -tracking-[0.7px];
+  }
+
+  .mantine-TextInput-input,
+  .mantine-YearPickerInput-input,
+  .mantine-Select-input,
+  .mantine-DatePickerInput-input,
+  .mantine-Textarea-input,
+  .mantine-FileInput-input {
+    @apply placeholder:text-dark3 text-dark1 focus:border-primary h-[50px] border border-[#C2C2C2] bg-[#F7FAFF] text-sm font-medium placeholder:-tracking-[1px] focus:bg-[#E8F0FE];
+  }
+
+  .mantine-Button-root {
+    @apply h-[50px] rounded-[5px] text-base leading-[22px] -tracking-[0.7px] text-white;
+
+    &[data-variant="default"] {
+      @apply text-dark1 font-semibold;
+    }
+  }
+
+  .mantine-Chip-label {
+    @apply text-dark2 flex-row-reverse bg-[#ECECEC];
+
+    &[data-checked="true"] {
+      @apply text-primary bg-[#DEE7F8] font-medium;
+    }
+  }
+
+  .mantine-Chip-checkIcon {
+    @apply text-primary;
+  }
+
+  .mantine-PinInput-input {
+    @apply focus:border-primary bg-[#F7FAFF] text-base font-bold text-[#1B1B1B] focus:bg-[#E8F0FE];
+  }
+
+  .mantine-Modal-overlay {
+    @apply bg-[#32323233] backdrop-blur-[14px];
+  }
+
+  .mantine-Accordion-item {
+    @apply border-0 bg-[#FBFBFE];
+    &[data-active="true"] {
+      @apply text-[#134CA2];
+    }
+  }
+
+  .mantine-Accordion-content {
+    @apply text-dark2 text-sm leading-[18px] font-medium -tracking-[1px] sm:text-base sm:leading-[22px];
+  }
+
+  .mantine-Accordion-label {
+    @apply text-dark1 text-base leading-[22px] font-semibold -tracking-[0.7px] sm:text-lg sm:leading-[25px];
+  }
+
+  .faq-tabs .mantine-Tabs-list {
+    @apply h-[70px] items-center rounded-[12px] border-0 bg-white pl-4;
+  }
+
+  .faq-tabs .mantine-Tabs-tab {
+    @apply text-dark3 h-[46px] rounded-[8px] text-base leading-[22px] font-medium -tracking-[0.7px];
+
+    &[data-active] {
+      @apply text-white;
+    }
+  }
+
+  .settings-tabs .mantine-Tabs-tab {
+    @apply border-dark4 hover:border-primary text-dark3 rounded-none border-b-2 bg-none px-0 pb-[9px] hover:bg-transparent;
+
+    &[data-active] {
+      @apply text-primary border-primary bg-transparent;
+    }
+  }
+
+  .settings-tabs .mantine-Tabs-list {
+    @apply gap-x-[15px];
+  }
+}

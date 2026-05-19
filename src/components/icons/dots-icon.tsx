@@ -1,0 +1,18 @@
+import type { IconProps } from "@/types/common";
+
+export const DotsIcon = (props: IconProps) => {
+    return (
+        <svg
+            width="4"
+            height="21"
+            viewBox="0 0 4 21"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            {...props}
+        >
+            <circle cx="2" cy="2.5" r="2" fill="#737375" />
+            <circle cx="2" cy="10.5" r="2" fill="#737375" />
+            <circle cx="2" cy="18.5" r="2" fill="#737375" />
+        </svg>
+    );
+};
